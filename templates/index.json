@@ -28,7 +28,7 @@
         "text_jJRtyM": {
           "type": "text",
           "settings": {
-            "text": "BLACK FRIDAY | 20%, 30%, 40% & UP TO 46% OFF"
+            "text": "CYBER MONDAY | 20%, 30%, 40% & UP TO 46% OFF"
           }
         },
         "text_gE4734": {
@@ -40,7 +40,7 @@
         "text_RJrCqd": {
           "type": "text",
           "settings": {
-            "text": "BLACK FRIDAY DEALS | BIG SAVINGS. NO CODE NEEDED."
+            "text": "CYBER MONDAY DEALS | BIG SAVINGS. NO CODE NEEDED."
           }
         },
         "text_rercxB": {
@@ -58,8 +58,8 @@
       ],
       "name": "Marquesina promocional",
       "settings": {
-        "background_color": "#e60023",
-        "text_color": "#ffffff",
+        "background_color": "#32E7F7",
+        "text_color": "#000000",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
       }
