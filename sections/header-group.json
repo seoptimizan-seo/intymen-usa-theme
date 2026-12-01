@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "💎 Free Shipping on Orders $40+ in the U.S. 💎",
+            "text": "💎 Free Shipping on Orders $60+ in the U.S. 💎",
             "link": "https://www.intymen.com/"
           }
         }
@@ -25,7 +25,6 @@
       "block_order": [
         "announcement-bar-0"
       ],
-      "disabled": true,
       "settings": {
         "auto_rotate": false,
         "change_slides_speed": 5,
