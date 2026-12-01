@@ -98,7 +98,7 @@
         "text_dARm33": {
           "type": "text",
           "settings": {
-            "text": "CYBER MONDAY: Get 30% OFF Sexy Boy"
+            "text": "CYBER DAYS: Get 30% OFF Sexy Boy"
           }
         },
         "text_rJjdcg": {
@@ -121,7 +121,7 @@
       ],
       "name": "Marquesina promocional",
       "settings": {
-        "background_color": "#32E7F7",
+        "background_color": "#32e7f7",
         "text_color": "#000000",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
