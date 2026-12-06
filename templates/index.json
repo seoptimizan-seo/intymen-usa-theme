@@ -28,25 +28,49 @@
         "text_jJRtyM": {
           "type": "text",
           "settings": {
-            "text": "CYBER DAYS | 20%, 30%, 40% & UP TO 46% OFF"
+            "text": "DESIGNED FOR COMFORT"
           }
         },
         "text_gE4734": {
           "type": "text",
           "settings": {
-            "text": "UP TO 46% OFF STOREWIDE | SHOP NOW"
+            "text": "MADE TO MOVE"
           }
         },
         "text_RJrCqd": {
           "type": "text",
           "settings": {
-            "text": "CYBER DAYS DEALS | BIG SAVINGS. NO CODE NEEDED."
+            "text": "LIGHTWEIGHT FEEL"
           }
         },
         "text_rercxB": {
           "type": "text",
           "settings": {
-            "text": "SAVE UP TO 46% | GRAB YOUR SIZE BEFORE IT'S GONE!"
+            "text": "EVERYDAY CONFIDENCE"
+          }
+        },
+        "text_eHPk7c": {
+          "type": "text",
+          "settings": {
+            "text": "ULTRA SOFT FABRIC"
+          }
+        },
+        "text_UKzndf": {
+          "type": "text",
+          "settings": {
+            "text": "BOLD STYLE"
+          }
+        },
+        "text_7yVEi6": {
+          "type": "text",
+          "settings": {
+            "text": "FEEL THE DIFFERENCE"
+          }
+        },
+        "text_hUH9BR": {
+          "type": "text",
+          "settings": {
+            "text": "FIND YOUR PERFECT FIT"
           }
         }
       },
@@ -54,171 +78,18 @@
         "text_jJRtyM",
         "text_gE4734",
         "text_RJrCqd",
-        "text_rercxB"
+        "text_rercxB",
+        "text_eHPk7c",
+        "text_UKzndf",
+        "text_7yVEi6",
+        "text_hUH9BR"
       ],
-      "disabled": true,
       "name": "Marquesina promocional",
       "settings": {
-        "background_color": "#32e7f7",
-        "text_color": "#000000",
+        "background_color": "#000000",
+        "text_color": "#FFFFFF",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
-      }
-    },
-    "seoptimizan_image_banner_CbYXVc": {
-      "type": "seoptimizan-image-banner",
-      "disabled": true,
-      "custom_css": [
-        "a.button {background-color: black; border: 0px; font-size: 20px; font-weight: 700; color: white;}",
-        "h2 {font-weight: 900 !important; font-family: \"arial Black\"; line-height: 30px; letter-spacing: 1px;}",
-        ".button {margin-top: 120px;}",
-        ".seopt-hero__media {display: block;}",
-        "h2 {color: #d29368; font-size: 90px; margin-bottom: 10px !important;}",
-        ".seopt-hero__text p {color: #000; font-weight: 500; margin-bottom: 0px !important; font-family: \"arial\"; font-size: 40px;}",
-        ".button {margin-top: 0px;}"
-      ],
-      "name": "Seoptimizan - Hero Banner (Image/Video)",
-      "settings": {
-        "background_mode": "image",
-        "image_desktop": "shopify://shop_images/banner-agust-desktop_1.jpg",
-        "image_mobile": "shopify://shop_images/banner-agust-mobile_1.jpg",
-        "video_url": "",
-        "heading": "",
-        "text": "",
-        "button_label": "",
-        "button_link": "shopify://collections/new-arrivals",
-        "overlay_color_1": "#ffffff",
-        "overlay_opacity_start": 0,
-        "overlay_stop_start": 70,
-        "overlay_color_2": "#5a5a5a",
-        "overlay_opacity_end": 30,
-        "overlay_stop_end": 100,
-        "overlay_angle": 360,
-        "min_height_mobile": 550,
-        "min_height_desktop": 600,
-        "content_max_width": 800,
-        "content_alignment": "center",
-        "border_radius": 0,
-        "custom_css": "@media (max-width: 1480px) and (min-width: 750px) {\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n\n  /*.seopt-hero__content-inner {\n    border: none !important;\n    background: rgba(255, 255, 255, 0.72);\n    max-width: 900px;\n    width: calc(100% - 48px);\n    margin: 0 auto;\n    padding: 24px 32px;\n    box-sizing: border-box;\n  }*/\n}\n@media (max-width: 750px) {\n  h2 {\n    font-size: 50px !important;\n  }\n.seopt-hero__text p {\n  font-size: 30px !important;\n}\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n}"
-      }
-    },
-    "seoptimizan_image_banner_BfR9Cy": {
-      "type": "seoptimizan-image-banner",
-      "disabled": true,
-      "custom_css": [
-        "a.button {background-color: black; border: 0px; font-size: 20px; font-weight: 700; color: white;}",
-        "h2 {font-weight: 900 !important; font-family: \"arial Black\"; line-height: 30px; letter-spacing: 1px;}",
-        ".button {margin-top: 120px;}",
-        ".seopt-hero__media {display: block;}",
-        "h2 {color: #d29368; font-size: 90px; margin-bottom: 10px !important;}",
-        ".seopt-hero__text p {color: #000; font-weight: 500; margin-bottom: 0px !important; font-family: \"arial\"; font-size: 40px;}",
-        ".button {margin-top: 0px;}"
-      ],
-      "name": "Seoptimizan - Hero Banner (Image/Video)",
-      "settings": {
-        "background_mode": "image",
-        "image_desktop": "shopify://shop_images/banner-sexy-mens-underwear-intymen-new-drops-travelers-desktop.jpg",
-        "image_mobile": "shopify://shop_images/banner-sexy-mens-underwear-intymen-nuew-drops-travelers-mobile.jpg",
-        "video_url": "",
-        "heading": "TRAVELERS",
-        "text": "<p>NEW ARRIVALS</p>",
-        "button_label": "VIEW COLLECTION",
-        "button_link": "shopify://collections/new-arrivals",
-        "overlay_color_1": "#ffffff",
-        "overlay_opacity_start": 0,
-        "overlay_stop_start": 70,
-        "overlay_color_2": "#5a5a5a",
-        "overlay_opacity_end": 30,
-        "overlay_stop_end": 100,
-        "overlay_angle": 360,
-        "min_height_mobile": 380,
-        "min_height_desktop": 550,
-        "content_max_width": 800,
-        "content_alignment": "center",
-        "border_radius": 0,
-        "custom_css": "@media (max-width: 1480px) and (min-width: 750px) {\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n\n  /*.seopt-hero__content-inner {\n    border: none !important;\n    background: rgba(255, 255, 255, 0.72);\n    max-width: 900px;\n    width: calc(100% - 48px);\n    margin: 0 auto;\n    padding: 24px 32px;\n    box-sizing: border-box;\n  }*/\n}\n@media (max-width: 750px) {\n  h2 {\n    font-size: 50px !important;\n  }\n.seopt-hero__text p {\n  font-size: 30px !important;\n}\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n}"
-      }
-    },
-    "seoptimizan_hero_slider_YdMtQg": {
-      "type": "seoptimizan-hero-slider",
-      "blocks": {
-        "slide_NrXxLQ": {
-          "type": "slide",
-          "settings": {
-            "background_mode": "image",
-            "image_desktop": "shopify://shop_images/intymen-sexy-mens-underwear-new-arrivals-desktop.jpg",
-            "image_mobile": "shopify://shop_images/intymen-sexy-mens-underwear-new-arrivals-mobile.jpg",
-            "video_url": "",
-            "heading": "Ballin",
-            "text": "<p>Sexy New Arrivals</p>",
-            "button_label": "VIEW COLLECTION",
-            "button_link": "shopify://collections/sexy-mens-underwear-new-arrivals",
-            "overlay_color_1": "#121212",
-            "overlay_opacity_start": 10,
-            "overlay_stop_start": 70,
-            "overlay_color_2": "#121212",
-            "overlay_opacity_end": 80,
-            "overlay_stop_end": 100,
-            "overlay_angle": 360,
-            "content_max_width": 720,
-            "content_alignment": "center",
-            "content_vertical_alignment": "center",
-            "text_alignment": "center"
-          }
-        },
-        "slide_JgcGWX": {
-          "type": "slide",
-          "settings": {
-            "background_mode": "image",
-            "image_desktop": "shopify://shop_images/intymen-mens-underwear-new-arrivals-desktop.jpg",
-            "image_mobile": "shopify://shop_images/intymen-mens-underwear-new-arrivals-mobile.jpg",
-            "video_url": "",
-            "heading": "TOURIST",
-            "text": "<p>New Arrivals</p>",
-            "button_label": "VIEW COLLECTION",
-            "button_link": "shopify://collections/new-arrivals",
-            "overlay_color_1": "#121212",
-            "overlay_opacity_start": 10,
-            "overlay_stop_start": 70,
-            "overlay_color_2": "#121212",
-            "overlay_opacity_end": 80,
-            "overlay_stop_end": 100,
-            "overlay_angle": 360,
-            "content_max_width": 720,
-            "content_alignment": "flex-start",
-            "content_vertical_alignment": "center",
-            "text_alignment": "center"
-          }
-        }
-      },
-      "block_order": [
-        "slide_NrXxLQ",
-        "slide_JgcGWX"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "a.button {background-color: white; border: 0px; font-size: 20px; font-weight: 700; color: black;}",
-        "h2 {font-weight: 600; line-height: 80px; letter-spacing: -5px;}",
-        " /*.seopt-hero__content-inner {border: 2px solid white; border-radius: 0px !important;}*/.button {margin-top: 120px;}",
-        ".seopt-hero__media {display: block;}",
-        "h2 {color: black; font-family: times; font-size: 110px;}",
-        "p {color: black; font-weight: 500; margin-bottom: 0px !important; font-size: 40px;}",
-        ".button {margin-top: 0px;}"
-      ],
-      "name": "Seoptimizan - Hero Slider PRO",
-      "settings": {
-        "enable_autoplay": true,
-        "autoplay_speed": 5,
-        "show_arrows": true,
-        "show_dots": true,
-        "min_height_mobile": 670,
-        "min_height_desktop": 550,
-        "border_radius": 0,
-        "heading_color": "#121212",
-        "text_color": "#121212",
-        "heading_size_mobile": 48,
-        "heading_size_desktop": 80,
-        "custom_css": "@media (max-width: 1480px) and (min-width: 750px) {\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: flex-end !important;\n  }\n}\n@media (max-width: 750px) {\n  h2 {\n    font-size: 70px !important;\n  }\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: start !important;\npadding-top: 110px !important;\n  }\n}\n  .seopt-hero__content-inner {\n    border: none !important;\n    background: rgba(255, 255, 255, 0.72);\n    max-width: 900px;\n    width: calc(100% - 48px);\n    margin: 0 auto;\n    padding: 24px 32px;\n    box-sizing: border-box;\n  }"
       }
     },
     "seoptimizan_image_banner_rjmgJq": {
@@ -289,7 +160,6 @@
     },
     "seoptimizan_image_banner_JHNdnP": {
       "type": "seoptimizan-image-banner",
-      "custom_css": [],
       "name": "Seoptimizan - Hero Banner (Image/Video)",
       "settings": {
         "background_mode": "image",
@@ -324,12 +194,6 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
-    },
-    "black_friday_ribon_XqJE8L": {
-      "type": "black-friday-ribon",
-      "disabled": true,
-      "name": "Black Friday ribbon",
-      "settings": {}
     },
     "featured_collection_QitER3": {
       "type": "featured-collection",
@@ -748,14 +612,10 @@
   "order": [
     "custom_liquid_aUkkRt",
     "marquesina_promocional_nNHaPT",
-    "seoptimizan_image_banner_CbYXVc",
-    "seoptimizan_image_banner_BfR9Cy",
-    "seoptimizan_hero_slider_YdMtQg",
     "seoptimizan_image_banner_rjmgJq",
     "featured_collection_YQkwxJ",
     "seoptimizan_image_banner_JHNdnP",
     "custom_liquid_ezEEA4",
-    "black_friday_ribon_XqJE8L",
     "featured_collection_QitER3",
     "featured_collection_HVawPm",
     "collection_list_XcXXdE",
