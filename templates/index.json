@@ -260,13 +260,12 @@
     },
     "featured_collection_YQkwxJ": {
       "type": "featured-collection",
-      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "shop-all",
         "products_to_show": 24,
-        "title": "<strong>UP TO 46% OFF — CYBER DAYS</strong>",
-        "heading_size": "h1",
+        "title": "<strong>BEST SELLERS – MOST WANTED</strong>",
+        "heading_size": "h2",
         "description": "",
         "show_description": false,
         "description_style": "body",
