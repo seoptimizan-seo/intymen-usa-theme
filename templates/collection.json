@@ -15,19 +15,19 @@
         "text_Agpnpk": {
           "type": "text",
           "settings": {
-            "text": "CYBER DAYS | 20%, 30%, 40% & UP TO 46% OFF"
+            "text": "🎅 CYBER SANTA IS HERE — 30% OFF ALL JOCKSTRAPS!"
           }
         },
         "text_f7nRgK": {
           "type": "text",
           "settings": {
-            "text": "UP TO 46% OFF STOREWIDE | SHOP NOW"
+            "text": "🎁 NEW DEALS EVERY DAY. UNWRAP MORE SAVINGS!"
           }
         },
         "text_DQeb88": {
           "type": "text",
           "settings": {
-            "text": "CYBER DAYS DEALS | BIG SAVINGS. NO CODE NEEDED."
+            "text": "🔥 30% OFF JOCKSTRAPS — GRAB YOUR SIZE BEFORE IT'S GONE!"
           }
         },
         "text_dRJ6Qi": {
@@ -43,7 +43,6 @@
         "text_DQeb88",
         "text_dRJ6Qi"
       ],
-      "disabled": true,
       "name": "Marquesina promocional",
       "settings": {
         "background_color": "#32e7f7",
