@@ -84,9 +84,52 @@
         "text_7yVEi6",
         "text_hUH9BR"
       ],
+      "disabled": true,
       "name": "Marquesina promocional",
       "settings": {
         "background_color": "#000000",
+        "text_color": "#ffffff",
+        "speed": 60,
+        "pause_label": "Pausar texto en movimiento"
+      }
+    },
+    "marquesina_promocional_dMKY3q": {
+      "type": "marquesina-promocional",
+      "blocks": {
+        "text_eQW3Rz": {
+          "type": "text",
+          "settings": {
+            "text": "🎅 CYBER SANTA IS HERE — 30% OFF ALL JOCKSTRAPS!"
+          }
+        },
+        "text_wHjqiT": {
+          "type": "text",
+          "settings": {
+            "text": "🎁 NEW DEALS EVERY DAY. UNWRAP MORE SAVINGS!"
+          }
+        },
+        "text_HAQVxC": {
+          "type": "text",
+          "settings": {
+            "text": "🔥 30% OFF JOCKSTRAPS — GRAB YOUR SIZE BEFORE IT'S GONE!"
+          }
+        },
+        "text_gdQUBM": {
+          "type": "text",
+          "settings": {
+            "text": "SAVE UP TO 46% | GRAB YOUR SIZE BEFORE IT'S GONE!"
+          }
+        }
+      },
+      "block_order": [
+        "text_eQW3Rz",
+        "text_wHjqiT",
+        "text_HAQVxC",
+        "text_gdQUBM"
+      ],
+      "name": "Marquesina promocional",
+      "settings": {
+        "background_color": "#E60023",
         "text_color": "#FFFFFF",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
@@ -131,6 +174,36 @@
     },
     "featured_collection_YQkwxJ": {
       "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "jockstraps",
+        "products_to_show": 24,
+        "title": "<strong>30% OFF ALL JOCKSTRAPS! Cyber Santa Is Here.</strong>",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_JwNYzK": {
+      "type": "featured-collection",
+      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "shop-all",
@@ -612,8 +685,10 @@
   "order": [
     "custom_liquid_aUkkRt",
     "marquesina_promocional_nNHaPT",
+    "marquesina_promocional_dMKY3q",
     "seoptimizan_image_banner_rjmgJq",
     "featured_collection_YQkwxJ",
+    "featured_collection_JwNYzK",
     "seoptimizan_image_banner_JHNdnP",
     "custom_liquid_ezEEA4",
     "featured_collection_QitER3",
