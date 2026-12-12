@@ -96,6 +96,12 @@
     "marquesina_promocional_dMKY3q": {
       "type": "marquesina-promocional",
       "blocks": {
+        "text_inkebF": {
+          "type": "text",
+          "settings": {
+            "text": "🔥 CYBER SANTA — 30% OFF ALL SEXY BOY. UP TO 46% OFF SELECT STYLES!"
+          }
+        },
         "text_eQW3Rz": {
           "type": "text",
           "settings": {
@@ -122,6 +128,7 @@
         }
       },
       "block_order": [
+        "text_inkebF",
         "text_eQW3Rz",
         "text_wHjqiT",
         "text_HAQVxC",
