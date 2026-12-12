@@ -129,8 +129,8 @@
       ],
       "name": "Marquesina promocional",
       "settings": {
-        "background_color": "#E60023",
-        "text_color": "#FFFFFF",
+        "background_color": "#e60023",
+        "text_color": "#ffffff",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
       }
@@ -173,6 +173,35 @@
       }
     },
     "featured_collection_YQkwxJ": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "sexy-mens-underwear",
+        "products_to_show": 24,
+        "title": "<strong>SEXY BOY — 30% OFF ALL STYLES, UP TO 46% OFF SELECT STYLES</strong>",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 6,
+        "enable_desktop_slider": false,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_6nM3dp": {
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
@@ -688,6 +717,7 @@
     "marquesina_promocional_dMKY3q",
     "seoptimizan_image_banner_rjmgJq",
     "featured_collection_YQkwxJ",
+    "featured_collection_6nM3dp",
     "featured_collection_JwNYzK",
     "seoptimizan_image_banner_JHNdnP",
     "custom_liquid_ezEEA4",
