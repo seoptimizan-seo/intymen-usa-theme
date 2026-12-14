@@ -196,6 +196,7 @@
     },
     "featured_collection_6nM3dp": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "jockstraps",
