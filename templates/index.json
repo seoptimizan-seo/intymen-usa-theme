@@ -99,40 +99,26 @@
         "text_inkebF": {
           "type": "text",
           "settings": {
-            "text": "🔥 CYBER SANTA — 30% OFF ALL SEXY BOY. UP TO 46% OFF SELECT STYLES!"
+            "text": "🎄 UP TO 48% OFF — THE ENTIRE STORE IS ON SALE!"
           }
         },
         "text_eQW3Rz": {
           "type": "text",
           "settings": {
-            "text": "🎅 CYBER SANTA IS HERE — 30% OFF ALL JOCKSTRAPS!"
+            "text": "🔥 30% TO 48% OFF STOREWIDE. DON'T WAIT UNTIL YOUR SIZE IS GONE!"
           }
         },
         "text_wHjqiT": {
           "type": "text",
           "settings": {
-            "text": "🎁 NEW DEALS EVERY DAY. UNWRAP MORE SAVINGS!"
-          }
-        },
-        "text_HAQVxC": {
-          "type": "text",
-          "settings": {
-            "text": "30% OFF ALL JOCKSTRAPS 🔥 UP TO 46% OFF SELECT STYLES!"
-          }
-        },
-        "text_gdQUBM": {
-          "type": "text",
-          "settings": {
-            "text": "SAVE UP TO 46% | GRAB YOUR SIZE BEFORE IT'S GONE!"
+            "text": "🎅 CYBER SANTA — EVERY COLLECTION. EVERY STYLE. ON SALE!"
           }
         }
       },
       "block_order": [
         "text_inkebF",
         "text_eQW3Rz",
-        "text_wHjqiT",
-        "text_HAQVxC",
-        "text_gdQUBM"
+        "text_wHjqiT"
       ],
       "name": "Marquesina promocional",
       "settings": {
