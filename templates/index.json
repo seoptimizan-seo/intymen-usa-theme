@@ -183,10 +183,10 @@
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
-        "collection": "sexy-mens-underwear",
+        "collection": "shop-all",
         "products_to_show": 24,
-        "title": "<strong>SEXY BOY — 30% OFF ALL STYLES, UP TO 46% OFF SELECT STYLES</strong>",
-        "heading_size": "h2",
+        "title": "<strong>STOREWIDE SALE — 30% TO 48% OFF</strong>",
+        "heading_size": "h1",
         "description": "",
         "show_description": false,
         "description_style": "body",
