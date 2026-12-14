@@ -32,6 +32,41 @@
         "padding_bottom": 20
       }
     },
+    "marquesina_promocional_7b9AMn": {
+      "type": "marquesina-promocional",
+      "blocks": {
+        "text_kqBAck": {
+          "type": "text",
+          "settings": {
+            "text": "🎄 UP TO 48% OFF — THE ENTIRE STORE IS ON SALE!"
+          }
+        },
+        "text_q93hRz": {
+          "type": "text",
+          "settings": {
+            "text": "🔥 30% TO 48% OFF STOREWIDE. DON'T WAIT UNTIL YOUR SIZE IS GONE!"
+          }
+        },
+        "text_Pz6baP": {
+          "type": "text",
+          "settings": {
+            "text": "🎅 CYBER SANTA — EVERY COLLECTION. EVERY STYLE. ON SALE!"
+          }
+        }
+      },
+      "block_order": [
+        "text_kqBAck",
+        "text_q93hRz",
+        "text_Pz6baP"
+      ],
+      "name": "Marquesina promocional",
+      "settings": {
+        "background_color": "#e60023",
+        "text_color": "#ffffff",
+        "speed": 60,
+        "pause_label": "Pausar texto en movimiento"
+      }
+    },
     "1759488092163f192b": {
       "type": "apps",
       "blocks": {
@@ -183,6 +218,7 @@
   },
   "order": [
     "header",
+    "marquesina_promocional_7b9AMn",
     "1759488092163f192b",
     "featured_collection_xbDXzR",
     "banner",
