@@ -9,44 +9,37 @@
  */
 {
   "sections": {
-    "marquesina_promocional_JbRFDR": {
+    "marquesina_promocional_VaWwCk": {
       "type": "marquesina-promocional",
       "blocks": {
-        "text_Agpnpk": {
+        "text_qRj9ik": {
           "type": "text",
           "settings": {
-            "text": "🎅 CYBER SANTA IS HERE — 30% OFF ALL JOCKSTRAPS!"
+            "text": "🎄 UP TO 48% OFF — THE ENTIRE STORE IS ON SALE!"
           }
         },
-        "text_f7nRgK": {
+        "text_3BbErN": {
           "type": "text",
           "settings": {
-            "text": "🎁 NEW DEALS EVERY DAY. UNWRAP MORE SAVINGS!"
+            "text": "🔥 30% TO 48% OFF STOREWIDE. DON'T WAIT UNTIL YOUR SIZE IS GONE!"
           }
         },
-        "text_DQeb88": {
+        "text_rcBHiW": {
           "type": "text",
           "settings": {
-            "text": "🔥 30% OFF JOCKSTRAPS — GRAB YOUR SIZE BEFORE IT'S GONE!"
-          }
-        },
-        "text_dRJ6Qi": {
-          "type": "text",
-          "settings": {
-            "text": "SAVE UP TO 46% | GRAB YOUR SIZE BEFORE IT'S GONE!"
+            "text": "🎅 CYBER SANTA — EVERY COLLECTION. EVERY STYLE. ON SALE!"
           }
         }
       },
       "block_order": [
-        "text_Agpnpk",
-        "text_f7nRgK",
-        "text_DQeb88",
-        "text_dRJ6Qi"
+        "text_qRj9ik",
+        "text_3BbErN",
+        "text_rcBHiW"
       ],
       "name": "Marquesina promocional",
       "settings": {
-        "background_color": "#E60023",
-        "text_color": "#FFFFFF",
+        "background_color": "#e60023",
+        "text_color": "#ffffff",
         "speed": 60,
         "pause_label": "Pausar texto en movimiento"
       }
@@ -81,7 +74,7 @@
     }
   },
   "order": [
-    "marquesina_promocional_JbRFDR",
+    "marquesina_promocional_VaWwCk",
     "banner",
     "product-grid"
   ]
