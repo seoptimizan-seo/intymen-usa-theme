@@ -1,0 +1,16 @@
+{%- comment -%}
+  Aviso corto de devoluciones antes de pagar (ficha de producto y carrito).
+  Parametro contexto: producto o carrito.
+  Texto alineado con /policies/refund-policy (solo defectos, danos y errores de envio).
+{%- endcomment -%}
+{%- if contexto == 'carrito' -%}
+  <p class="seopt-aviso-devoluciones seopt-aviso-devoluciones--carrito">
+    Underwear is final sale except for manufacturing defects, shipping damage, or shipping errors.
+    Details in our <a href="{{ routes.root_url }}policies/refund-policy">Refund Policy</a>.
+  </p>
+{%- else -%}
+  <p class="seopt-aviso-devoluciones seopt-aviso-devoluciones--producto">
+    Hygiene policy: all underwear is final sale. We only accept claims for defective, damaged, or incorrectly shipped items.
+    See our <a href="{{ routes.root_url }}policies/refund-policy">Refund Policy</a>.
+  </p>
+{%- endif -%}

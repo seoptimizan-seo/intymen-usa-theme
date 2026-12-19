@@ -25,3 +25,23 @@ body.sexy-mens-underwear [id^="shopify-section-sections--"][id$="__header"],
 body.sexy-mens-underwear-new-arrivals [id^="shopify-section-sections--"][id$="__header"] {
   display: none;
 }
+
+/* Aviso corto de devoluciones (snippet seopt-aviso-devoluciones) en ficha de producto y carrito. */
+:root {
+  --seopt-aviso-size: 1.2rem;
+  --seopt-aviso-opacity: 0.75;
+  --seopt-aviso-gap: 1.2rem;
+}
+.seopt-aviso-devoluciones {
+  font-size: var(--seopt-aviso-size);
+  line-height: 1.5;
+  opacity: var(--seopt-aviso-opacity);
+  margin: var(--seopt-aviso-gap) 0 0;
+}
+.seopt-aviso-devoluciones a {
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+.seopt-aviso-devoluciones--carrito {
+  text-align: center;
+}
