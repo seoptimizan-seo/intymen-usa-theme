@@ -1,5 +1,5 @@
 /* ==========================================================================
-   seopt-marquesina-promocional.css  |  Versión 1.1.0 (2026-11-23)
+   seopt-marquesina-promocional.css  |  Versión 1.2.0 (2026-12-22)
    Librería: seoptimizan-shopify-components  |  Autor: Seoptimizan
    Componente: marquesina-promocional  |  Bloque CSS: .seopt-ribbon
 
@@ -33,6 +33,12 @@
   overflow: hidden;
   background: var(--seopt-ribbon-bg, #121212);
   color: var(--seopt-ribbon-color, #ffffff);
+}
+
+/* data-ended: ya pasó la fecha de fin. data-waiting: todavía no empieza. */
+.seopt-ribbon[data-ended],
+.seopt-ribbon[data-waiting] {
+  display: none;
 }
 
 .seopt-ribbon__toggle {

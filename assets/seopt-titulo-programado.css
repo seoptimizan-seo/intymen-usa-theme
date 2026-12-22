@@ -1,0 +1,20 @@
+/* ==========================================================================
+   seopt-titulo-programado.css  |  Versión 1.0.0 (2026-12-22)
+   Librería: seoptimizan-shopify-components  |  Autor: Seoptimizan
+   Componente: titulo-programado  |  Bloque CSS: .seopt-titulo
+
+   Sin variables: tamaño, márgenes y colores son los del título de Dawn.
+   El JS marca data-ended cuando ya pasó la fecha. Sin JS se ve el primer título.
+   ========================================================================== */
+
+.seopt-titulo__after {
+  display: none;
+}
+
+.seopt-titulo__switch[data-ended] .seopt-titulo__before {
+  display: none;
+}
+
+.seopt-titulo__switch[data-ended] .seopt-titulo__after {
+  display: inline;
+}

@@ -1,5 +1,5 @@
 /*
- * seopt-marquesina-promocional.js  |  Versión 1.1.0 (2026-11-23)
+ * seopt-marquesina-promocional.js  |  Versión 1.2.0 (2026-12-22)
  * Librería: seoptimizan-shopify-components  |  Autor: Seoptimizan
  *
  * Elemento personalizado <seopt-ribbon>: controla la pausa de la marquesina y
@@ -7,6 +7,10 @@
  * Se carga desde la sección con defer. Sin variables globales ni librerías.
  * Compatible con el editor de temas: connectedCallback se ejecuta cada vez
  * que Shopify vuelve a insertar la sección (shopify:section:load).
+ *
+ * Fechas (data-starts-at y data-ends-at, segundos Unix): la sección carga este archivo sin
+ * defer, así que connectedCallback corre al abrir la etiqueta, antes de que se
+ * dibuje el contenido. Fuera de sus fechas, la marquesina no llega a verse.
  *
  * Accesibilidad (WCAG 2.2.2 Pausar, detener, ocultar):
  *   - botón de pausa/reproducción operable con teclado;
@@ -20,6 +24,24 @@
 
   class SeoptRibbon extends HTMLElement {
     connectedCallback() {
+      const endsAt = Number(this.getAttribute('data-ends-at'));
+      if (endsAt > 0 && Date.now() > endsAt * 1000) {
+        this.setAttribute('data-ended', '');
+        return;
+      }
+      const startsAt = Number(this.getAttribute('data-starts-at'));
+      if (startsAt > 0 && Date.now() <= startsAt * 1000) return;
+      this.removeAttribute('data-waiting');
+      if (document.readyState === 'loading') {
+        /* Los hijos todavía no están en el documento. */
+        document.addEventListener('DOMContentLoaded', () => this.init(), { once: true });
+      } else {
+        this.init();
+      }
+    }
+
+    init() {
+      if (!this.isConnected) return;
       this.inner = this.querySelector('[data-seopt-ribbon-inner]');
       this.toggle = this.querySelector('[data-seopt-ribbon-toggle]');
       if (!this.inner || !this.toggle) return;

@@ -1,5 +1,5 @@
 {%- comment -%}
-  marquesina-promocional  |  Versión 1.1.0 (2026-11-23)
+  marquesina-promocional  |  Versión 1.2.0 (2026-12-22)
   Librería: seoptimizan-shopify-components  |  Autor: Seoptimizan
   Dawn: mínimo 15.2.0  |  Requiere core: no
   No se edita en el repo de un cliente: se corrige en la librería y se actualiza.
@@ -11,6 +11,8 @@
   sección no se muestra (no hay textos de respaldo en el código).
 
   Archivos: assets/seopt-marquesina-promocional.css y .js (el JS se carga con defer).
+  Con fecha de inicio o de fin, el JS se carga sin defer para mostrar u ocultar la
+  marquesina antes de que se dibuje, aunque la página venga de la caché de Shopify.
   Variables CSS y personalización: ver README del componente.
 
   Accesibilidad (WCAG 2.2.2 Pausar, detener, ocultar):
@@ -21,12 +23,53 @@
     de pantalla no lean cada texto dos veces.
 {%- endcomment -%}
 
-{%- if section.blocks.size > 0 -%}
+{%- liquid
+  assign ends_ts = 0
+  if section.settings.ends_at != blank
+    assign ends_ts = section.settings.ends_at | strip | date: '%s' | plus: 0
+    if ends_ts < 1000000000
+      assign ends_ts = 0
+    endif
+  endif
+  assign starts_ts = 0
+  if section.settings.starts_at != blank
+    assign starts_ts = section.settings.starts_at | strip | date: '%s' | plus: 0
+    if starts_ts < 1000000000
+      assign starts_ts = 0
+    endif
+  endif
+  assign now_ts = 'now' | date: '%s' | plus: 0
+  if now_ts > starts_ts
+    assign starts_ts = 0
+  endif
+  assign ended = false
+  if ends_ts > 0 and now_ts > ends_ts
+    assign ended = true
+  endif
+  if request.design_mode
+    assign ended = false
+    assign ends_ts = 0
+    assign starts_ts = 0
+  endif
+  assign scheduled = false
+  if ends_ts > 0 or starts_ts > 0
+    assign scheduled = true
+  endif
+-%}
+
+{%- if section.blocks.size > 0 and ended == false -%}
   {{ 'seopt-marquesina-promocional.css' | asset_url | stylesheet_tag }}
+  {%- if scheduled -%}
+    {% # theme-check-disable ParserBlockingScript %}
+    <script src="{{ 'seopt-marquesina-promocional.js' | asset_url }}"></script>
+    {% # theme-check-enable ParserBlockingScript %}
+  {%- endif -%}
 
   <seopt-ribbon
     id="Marquee-{{ section.id }}"
     class="seopt-ribbon"
+    {% if ends_ts > 0 %}data-ends-at="{{ ends_ts }}"{% endif %}
+    {% if starts_ts > 0 %}data-starts-at="{{ starts_ts }}" data-waiting{% endif %}
     style="--seopt-ribbon-bg: {{ section.settings.background_color | default: '#121212' }}; --seopt-ribbon-color: {{ section.settings.text_color | default: '#ffffff' }}; --seopt-ribbon-speed: {{ section.settings.speed | default: 60 }}s;"
   >
     <button
@@ -70,7 +113,9 @@
     </div>
   </seopt-ribbon>
 
-  <script src="{{ 'seopt-marquesina-promocional.js' | asset_url }}" defer="defer"></script>
+  {%- unless scheduled -%}
+    <script src="{{ 'seopt-marquesina-promocional.js' | asset_url }}" defer="defer"></script>
+  {%- endunless -%}
 {%- endif -%}
 
 {% schema %}
@@ -103,6 +148,18 @@
       "id": "pause_label",
       "label": "Etiqueta accesible del botón de pausa",
       "default": "Pausar texto en movimiento"
+    },
+    {
+      "type": "text",
+      "id": "starts_at",
+      "label": "Empieza",
+      "info": "Opcional. Mismo formato que \"Termina\". Vacío: ya empezó. Antes de esa hora la marquesina no se muestra."
+    },
+    {
+      "type": "text",
+      "id": "ends_at",
+      "label": "Termina",
+      "info": "Opcional. Fecha, hora y zona horaria, por ejemplo 2026-11-30T23:59:00-05:00. Vacío: sin fin. Al llegar esa hora la marquesina deja de mostrarse. En el editor de temas se ve siempre."
     }
   ],
   "blocks": [

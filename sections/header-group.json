@@ -82,7 +82,7 @@
         "enabled": true,
         "only_home": false,
         "starts_at": "",
-        "ends_at": "",
+        "ends_at": "2026-12-25T23:59:00-05:00",
         "shape": "text",
         "text": "🎄",
         "color_a": "#222222",

@@ -84,13 +84,13 @@
         "text_7yVEi6",
         "text_hUH9BR"
       ],
-      "disabled": true,
       "name": "Marquesina promocional",
       "settings": {
         "background_color": "#000000",
         "text_color": "#ffffff",
         "speed": 60,
-        "pause_label": "Pausar texto en movimiento"
+        "pause_label": "Pausar texto en movimiento",
+        "starts_at": "2026-12-24T23:59:00-05:00"
       }
     },
     "marquesina_promocional_dMKY3q": {
@@ -125,7 +125,8 @@
         "background_color": "#e60023",
         "text_color": "#ffffff",
         "speed": 60,
-        "pause_label": "Pausar texto en movimiento"
+        "pause_label": "Pausar texto en movimiento",
+        "ends_at": "2026-12-24T23:59:00-05:00"
       }
     },
     "seoptimizan_image_banner_rjmgJq": {
@@ -165,13 +166,26 @@
         "custom_css": "@media (max-width: 1480px) and (min-width: 750px) {\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n\n  /*.seopt-hero__content-inner {\n    border: none !important;\n    background: rgba(255, 255, 255, 0.72);\n    max-width: 900px;\n    width: calc(100% - 48px);\n    margin: 0 auto;\n    padding: 24px 32px;\n    box-sizing: border-box;\n  }*/\n}\n@media (max-width: 750px) {\n  h2 {\n    font-size: 50px !important;\n  }\n.seopt-hero__text p {\n  font-size: 30px !important;\n}\n  .seopt-hero__content {\n    overflow: hidden;\nalign-items: center !important;\n  }\n}"
       }
     },
+    "seoptimizan_titulo_programado_finpromo": {
+      "type": "seoptimizan-titulo-programado",
+      "name": "Título programado",
+      "settings": {
+        "title": "<strong>STOREWIDE SALE — 20% TO 41% OFF</strong>",
+        "ends_at": "2026-12-24T23:59:00-05:00",
+        "title_after": "<strong>BEST SELLERS – MOST WANTED</strong>",
+        "heading_size": "h1",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
     "featured_collection_YQkwxJ": {
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "shop-all",
         "products_to_show": 24,
-        "title": "<strong>STOREWIDE SALE — 20% TO 41% OFF</strong>",
+        "title": "",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -190,7 +204,7 @@
         "quick_add": "none",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
-        "padding_top": 36,
+        "padding_top": 0,
         "padding_bottom": 36
       }
     },
@@ -710,6 +724,7 @@
     "marquesina_promocional_nNHaPT",
     "marquesina_promocional_dMKY3q",
     "seoptimizan_image_banner_rjmgJq",
+    "seoptimizan_titulo_programado_finpromo",
     "featured_collection_YQkwxJ",
     "featured_collection_6nM3dp",
     "featured_collection_JwNYzK",

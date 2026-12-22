@@ -49,7 +49,8 @@
         "background_color": "#e60023",
         "text_color": "#ffffff",
         "speed": 60,
-        "pause_label": "Pausar texto en movimiento"
+        "pause_label": "Pausar texto en movimiento",
+        "ends_at": "2026-12-24T23:59:00-05:00"
       }
     },
     "product-grid": {

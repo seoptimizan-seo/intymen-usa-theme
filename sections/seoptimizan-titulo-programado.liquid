@@ -1,0 +1,134 @@
+{%- comment -%}
+  seoptimizan-titulo-programado  |  Versión 1.0.0 (2026-12-22)
+  Librería: seoptimizan-shopify-components  |  Autor: Seoptimizan
+  Dawn: mínimo 15.2.0  |  Requiere core: no
+  No se edita en el repo de un cliente: se corrige en la librería y se actualiza.
+
+  Sección: título que cambia solo a una fecha y hora. Va justo encima de una
+  sección nativa (por ejemplo "Colección destacada") con su propio título vacío.
+  Usa las clases de título de Dawn, así que se ve igual que el título nativo.
+
+  Archivos: assets/seopt-titulo-programado.css y .js. Con fecha, el JS se carga
+  sin defer para elegir el texto antes de que se dibuje, aunque la página venga
+  de la caché de Shopify.
+{%- endcomment -%}
+
+{%- liquid
+  assign ends_ts = 0
+  if section.settings.ends_at != blank
+    assign ends_ts = section.settings.ends_at | strip | date: '%s' | plus: 0
+    if ends_ts < 1000000000
+      assign ends_ts = 0
+    endif
+  endif
+  assign now_ts = 'now' | date: '%s' | plus: 0
+  assign ended = false
+  if ends_ts > 0 and now_ts > ends_ts
+    assign ended = true
+  endif
+  if request.design_mode
+    assign ended = false
+    assign ends_ts = 0
+  endif
+  assign title = section.settings.title
+  if ended
+    assign title = section.settings.title_after
+  endif
+-%}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{%- if title != blank or ended == false -%}
+  {{ 'seopt-titulo-programado.css' | asset_url | stylesheet_tag }}
+  {%- if ends_ts > 0 and ended == false -%}
+    {% # theme-check-disable ParserBlockingScript %}
+    <script src="{{ 'seopt-titulo-programado.js' | asset_url }}"></script>
+    {% # theme-check-enable ParserBlockingScript %}
+  {%- endif -%}
+
+  <div class="color-{{ section.settings.color_scheme }} gradient">
+    <div class="section-{{ section.id }}-padding">
+      <div class="title-wrapper title-wrapper--no-top-margin page-width seopt-titulo">
+        <h2 class="title inline-richtext {{ section.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+          {%- if ends_ts > 0 and ended == false -%}
+            <seopt-scheduled-title class="seopt-titulo__switch" data-ends-at="{{ ends_ts }}">
+              <span class="seopt-titulo__before">{{ section.settings.title }}</span>
+              <span class="seopt-titulo__after">{{ section.settings.title_after }}</span>
+            </seopt-scheduled-title>
+          {%- else -%}
+            {{ title }}
+          {%- endif -%}
+        </h2>
+      </div>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Título programado",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Título",
+      "default": "Título de la sección"
+    },
+    {
+      "type": "text",
+      "id": "ends_at",
+      "label": "Cambia el",
+      "info": "Opcional. Fecha, hora y zona horaria, por ejemplo 2026-11-30T23:59:00-05:00. Vacío: el título no cambia. En el editor de temas se ve siempre el primer título."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title_after",
+      "label": "Título después de esa fecha",
+      "info": "Vacío: después de la fecha no se muestra ningún título."
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Tamaño",
+      "options": [
+        { "value": "h2", "label": "Pequeño" },
+        { "value": "h1", "label": "Mediano" },
+        { "value": "h0", "label": "Grande" },
+        { "value": "hxl", "label": "Muy grande" },
+        { "value": "hxxl", "label": "Enorme" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Esquema de colores",
+      "default": "scheme-1"
+    },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Relleno superior", "default": 36 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Relleno inferior", "default": 0 }
+  ],
+  "presets": [
+    {
+      "name": "Título programado"
+    }
+  ]
+}
+{% endschema %}
